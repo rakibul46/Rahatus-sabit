@@ -1,0 +1,1 @@
+# Rahatus-sabit
